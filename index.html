@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elakkiya V | Aspiring Full-Stack Developer & B.Tech IT</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Portfolio of Elakkiya V - Aspiring Full-Stack Developer & B.Tech Information Technology student at Nandha Engineering College. Skilled in Java, JavaScript, Python, SQL, and Web Development.">
+  <meta name="keywords" content="Elakkiya V, Full-Stack Developer, B.Tech IT, Nandha Engineering College, Java, JavaScript, HTML, CSS, SQL, LeetCode, IBM Quantum, Portfolio">
+  <meta name="author" content="Elakkiya V">
+  
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Elakkiya V - Aspiring Full-Stack Developer">
+  <meta property="og:description" content="B.Tech IT Student skilled in Java, JavaScript, Web Technologies & Database Systems. Explore projects, certifications, and live interactive demos.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&auto=format&fit=crop&q=80">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Interactive Particle Background Canvas -->
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Elakkiya V Homepage">
+        <span class="logo-badge">EV</span>
+        <span class="logo-text">Elakkiya<span class="highlight">.dev</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#quantum-lab" class="nav-link">Quantum Lab</a></li>
+          <li><a href="#timeline" class="nav-link">Timeline</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="btn-icon theme-btn" aria-label="Toggle light/dark theme" title="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- View Resume CTA -->
+        <button class="btn btn-sm btn-outline nav-resume-btn" id="openResumeModalBtn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Resume</span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Open mobile menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Status Badge -->
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Available for Internships & Projects</span>
+          </div>
+
+          <!-- Hero Headings -->
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Elakkiya V</span>
+          </h1>
+          <div class="hero-role-wrapper">
+            <span class="role-prefix">I am an </span>
+            <span class="dynamic-typing" id="dynamicRole">Aspiring Full-Stack Developer</span>
+            <span class="cursor-blink">|</span>
+          </div>
+
+          <!-- Hero Description -->
+          <p class="hero-description">
+            B.Tech Information Technology student at <strong>Nandha Engineering College</strong> passionate about crafting functional, modern web applications, exploring quantum logic, and engineering clean, data-driven solutions.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <button class="btn btn-glass" id="heroResumeBtn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download CV</span>
+            </button>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <!-- Quick Connect Badges -->
+          <div class="hero-quick-links">
+            <a href="https://leetcode.com/u/elakkiyaveeranK/" target="_blank" rel="noopener noreferrer" class="quick-link-item" title="Visit LeetCode Profile">
+              <span class="quick-link-icon leetcode-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.607 2.6 2.6 0 0 1 .612-.472l3.87-4.143 5.405-5.788c.54-.54.54-1.414 0-1.954A1.374 1.374 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                </svg>
+              </span>
+              <span>LeetCode Profile</span>
+            </a>
+            <button class="quick-link-item copy-btn" data-copy="elakkiya051@gmail.com" title="Copy Email">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>elakkiya051@gmail.com</span>
+            </button>
+            <span class="quick-link-item static">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Erode, Tamil Nadu</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Code Card -->
+        <div class="hero-visual">
+          <div class="code-window glass-card">
+            <div class="code-window-header">
+              <div class="window-controls">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+              </div>
+              <div class="window-title">developer_profile.json</div>
+              <button class="copy-code-btn" id="copyCodeProfile" title="Copy profile JSON">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              </button>
+            </div>
+            <div class="code-window-body">
+              <pre><code><span class="token-keyword">const</span> <span class="token-def">candidate</span> = {
+  <span class="token-property">name</span>: <span class="token-string">"Elakkiya V"</span>,
+  <span class="token-property">degree</span>: <span class="token-string">"B.Tech Information Technology"</span>,
+  <span class="token-property">institution</span>: <span class="token-string">"Nandha Engineering College"</span>,
+  <span class="token-property">batch</span>: <span class="token-string">"2024 - 2028"</span>,
+  <span class="token-property">cgpa</span>: <span class="token-number">7.2</span>,
+  <span class="token-property">coreLanguages</span>: [<span class="token-string">"Java"</span>, <span class="token-string">"JavaScript"</span>, <span class="token-string">"Python"</span>],
+  <span class="token-property">webStack</span>: [<span class="token-string">"HTML5"</span>, <span class="token-string">"CSS3"</span>, <span class="token-string">"SQL"</span>],
+  <span class="token-property">certifications</span>: [
+    <span class="token-string">"IBM Quantum Coding"</span>,
+    <span class="token-string">"NPTEL HCI Design"</span>,
+    <span class="token-string">"Rapid Technical Innovation"</span>
+  ],
+  <span class="token-property">status</span>: <span class="token-string">"Ready for Opportunities 🚀"</span>
+};</code></pre>
+            </div>
+            <div class="code-window-footer">
+              <div class="code-status">
+                <span class="status-indicator"></span>
+                <span>Compiled successfully • UTF-8</span>
+              </div>
+              <span class="code-lang">JavaScript / JSON</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY STATS COUNTERS -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card glass-card">
+            <div class="stat-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="7.2">7.2</span>
+              <span class="stat-label">Academic CGPA</span>
+              <span class="stat-sub">B.Tech Information Tech</span>
+            </div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="4">4</span><span class="stat-plus">+</span>
+              <span class="stat-label">Core Projects</span>
+              <span class="stat-sub">Management, Systems & Quantum</span>
+            </div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="3">3</span>
+              <span class="stat-label">Key Certifications</span>
+              <span class="stat-sub">IBM, NPTEL (HCI) & Tech</span>
+            </div>
+          </div>
+
+          <div class="stat-card glass-card">
+            <div class="stat-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="100">100</span><span class="stat-plus">%</span>
+              <span class="stat-label">Growth Mindset</span>
+              <span class="stat-sub">Active LeetCode Problem Solver</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Elakkiya</span></h2>
+          <p class="section-subtitle">A blend of computer science foundations, practical coding, and passion for continuous innovation.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Biography & Tabs -->
+          <div class="about-card glass-card">
+            <div class="about-tabs">
+              <button class="about-tab-btn active" data-tab="summary">Profile Summary</button>
+              <button class="about-tab-btn" data-tab="passions">Focus & Philosophy</button>
+              <button class="about-tab-btn" data-tab="softskills">Interpersonal Strengths</button>
+            </div>
+
+            <div class="about-tab-content active" id="tab-summary">
+              <p class="about-text">
+                I am an aspiring Full-Stack Developer and B.Tech Information Technology student at <strong>Nandha Engineering College (Autonomous), Erode</strong>. With solid grounding in <strong>Java, JavaScript, HTML5, CSS3, and SQL</strong>, I enjoy developing applications that solve real-world logistical and operational problems.
+              </p>
+              <p class="about-text">
+                Having hands-on exposure to introductory <strong>Quantum Computing with IBM</strong> and completing the <strong>NPTEL Human-Computer Interfaces (HCI)</strong> certification, I combine analytical algorithmic thinking with intuitive user experience principles.
+              </p>
+              
+              <div class="info-meta-grid">
+                <div class="meta-item">
+                  <span class="meta-title">Location:</span>
+                  <span class="meta-val">Erode, Tamil Nadu, India</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-title">College:</span>
+                  <span class="meta-val">Nandha Engineering College</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-title">Degree:</span>
+                  <span class="meta-val">B.Tech - Information Technology (2024–2028)</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-title">Languages:</span>
+                  <span class="meta-val">English (Proficient), Tamil (Native)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-tab-content" id="tab-passions">
+              <p class="about-text">
+                <strong>Why Full-Stack Development?</strong> I love building end-to-end digital solutions where structured database schemas and robust backend logic meet responsive, accessible user interfaces.
+              </p>
+              <ul class="passion-list">
+                <li>
+                  <div class="passion-bullet">01</div>
+                  <div>
+                    <strong>Data Structure & Logic:</strong> Regular practice on LeetCode with Java and JavaScript to sharpen problem-solving and algorithmic complexity.
+                  </div>
+                </li>
+                <li>
+                  <div class="passion-bullet">02</div>
+                  <div>
+                    <strong>Modern Web Standards:</strong> Crafting responsive, accessible, and fast web pages using semantic HTML5 and clean CSS architectures.
+                  </div>
+                </li>
+                <li>
+                  <div class="passion-bullet">03</div>
+                  <div>
+                    <strong>Emerging Technologies:</strong> Fascinated by quantum computing gates and technical innovation methods discovered through IBM and NPTEL modules.
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-tab-content" id="tab-softskills">
+              <p class="about-text">
+                Great software is built through collaboration, rigorous time management, and adaptability. Here are the core soft skills I bring to engineering teams:
+              </p>
+              <div class="soft-skills-badges">
+                <span class="badge-pill"><span class="badge-dot"></span> Problem Solving</span>
+                <span class="badge-pill"><span class="badge-dot"></span> Teamwork & Collaboration</span>
+                <span class="badge-pill"><span class="badge-dot"></span> Quick Learning</span>
+                <span class="badge-pill"><span class="badge-dot"></span> Time Management</span>
+                <span class="badge-pill"><span class="badge-dot"></span> Effective Communication</span>
+                <span class="badge-pill"><span class="badge-dot"></span> Attention to Detail</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Quick Highlights -->
+          <div class="about-highlights-col">
+            <div class="highlight-box glass-card">
+              <div class="highlight-header">
+                <div class="icon-avatar">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                </div>
+                <div>
+                  <h3 class="highlight-title">Academic Highlights</h3>
+                  <span class="highlight-sub">Nandha Engineering College (Autonomous)</span>
+                </div>
+              </div>
+              <p class="highlight-desc">
+                Pursuing B.Tech in Information Technology with consistent academic dedication, maintaining a <strong>7.2 CGPA</strong>. Actively participating in technical symposiums, hackathons, and innovation projects.
+              </p>
+              <div class="highlight-tags">
+                <span class="mini-tag">Data Structures</span>
+                <span class="mini-tag">DBMS</span>
+                <span class="mini-tag">OOPs</span>
+                <span class="mini-tag">HCI Design</span>
+              </div>
+            </div>
+
+            <div class="highlight-box glass-card">
+              <div class="highlight-header">
+                <div class="icon-avatar leetcode-avatar">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.607 2.6 2.6 0 0 1 .612-.472l3.87-4.143 5.405-5.788c.54-.54.54-1.414 0-1.954A1.374 1.374 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="highlight-title">Problem Solving Track</h3>
+                  <span class="highlight-sub">LeetCode: @elakkiyaveeranK</span>
+                </div>
+              </div>
+              <p class="highlight-desc">
+                Cultivating strong algorithmic thinking by systematically practicing data structure problems (Arrays, Strings, HashMaps, Two-Pointers, and Logic).
+              </p>
+              <a href="https://leetcode.com/u/elakkiyaveeranK/" target="_blank" rel="noopener noreferrer" class="link-with-arrow">
+                <span>View LeetCode Profile</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS MATRIX -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Tech Stack</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Proficiencies</span></h2>
+          <p class="section-subtitle">Core technologies, languages, databases, and developer utilities in my toolkit.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-code">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div>
+                <h3 class="category-title">Programming</h3>
+                <span class="category-badge">Core Foundations</span>
+              </div>
+            </div>
+            
+            <div class="skills-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon java-color">☕</span>
+                    <span class="skill-name">Java</span>
+                  </div>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+                <p class="skill-detail">Object-Oriented Programming, Collections, Logic Building & Application Backend.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon js-color">⚡</span>
+                    <span class="skill-name">JavaScript</span>
+                  </div>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+                <p class="skill-detail">ES6+, DOM Manipulation, Event Listeners, Asynchronous JS, Dynamic UI state.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon py-color">🐍</span>
+                    <span class="skill-name">Python (Basic)</span>
+                  </div>
+                  <span class="skill-level">Foundational</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 65%;"></div></div>
+                <p class="skill-detail">Basic scripting, data manipulation, algorithm fundamentals & Quantum scripts.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Technologies -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-web">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <div>
+                <h3 class="category-title">Web Technologies</h3>
+                <span class="category-badge">Frontend & UI</span>
+              </div>
+            </div>
+
+            <div class="skills-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon html-color">🌐</span>
+                    <span class="skill-name">HTML5</span>
+                  </div>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+                <p class="skill-detail">Semantic markup, SEO optimization, Accessibility (ARIA), Web Components.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon css-color">🎨</span>
+                    <span class="skill-name">CSS3 & Styling</span>
+                  </div>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+                <p class="skill-detail">Flexbox, CSS Grid, Custom Properties, Glassmorphism, Micro-animations & Responsive.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon hci-color">🖥️</span>
+                    <span class="skill-name">HCI & UX Design</span>
+                  </div>
+                  <span class="skill-level">NPTEL Certified</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+                <p class="skill-detail">User-centered design principles, usability testing, and intuitive interface workflows.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases & Tools -->
+          <div class="skill-category-card glass-card">
+            <div class="category-header">
+              <div class="category-icon icon-tools">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <div>
+                <h3 class="category-title">Database & Tools</h3>
+                <span class="category-badge">Ecosystem</span>
+              </div>
+            </div>
+
+            <div class="skills-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon sql-color">🗄️</span>
+                    <span class="skill-name">SQL / Relational DB</span>
+                  </div>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+                <p class="skill-detail">Schema Design, Table Normalization, Complex Queries, Joins, and CRUD operations.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon git-color">🐙</span>
+                    <span class="skill-name">Git & VS Code</span>
+                  </div>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+                <p class="skill-detail">Version control workflow, commits, branching, modern code editor setup & debugging.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-name-wrap">
+                    <span class="tech-icon q-color">⚛️</span>
+                    <span class="skill-name">IBM Quantum Tools</span>
+                  </div>
+                  <span class="skill-level">Certified</span>
+                </div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%;"></div></div>
+                <p class="skill-detail">Introductory quantum circuits, Qiskit fundamentals, logic gates & state analysis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Projects & <span class="gradient-text">Innovations</span></h2>
+          <p class="section-subtitle">Academic and hands-on software engineering projects demonstrating data design, logic, and emerging technology.</p>
+        </div>
+
+        <!-- Project Filter Tabs -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects (4)</button>
+          <button class="filter-btn" data-filter="software">Management Systems</button>
+          <button class="filter-btn" data-filter="quantum">Quantum & Innovation</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Hospital Management System -->
+          <div class="project-card glass-card" data-category="software" data-project-id="hospital">
+            <div class="project-banner project-hospital">
+              <div class="banner-overlay">
+                <span class="banner-badge">Academic Application</span>
+              </div>
+              <div class="banner-icon">🏥</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">SQL</span>
+                <span class="tag">DBMS</span>
+                <span class="tag">Data Architecture</span>
+              </div>
+              <h3 class="project-title">Hospital Management System</h3>
+              <p class="project-summary">
+                Developed an academic application to organize, record, and manage hospital-related operations, patient records, and doctor scheduling with relational database accessibility.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Normalized SQL schema for patient & ward records</span>
+                </div>
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Structured CRUD operations & query optimization</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-outline open-project-modal" data-project-id="hospital">
+                  <span>View Details & Architecture</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Traffic Management System -->
+          <div class="project-card glass-card" data-category="software" data-project-id="traffic">
+            <div class="project-banner project-traffic">
+              <div class="banner-overlay">
+                <span class="banner-badge">Algorithm & Logic</span>
+              </div>
+              <div class="banner-icon">🚦</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">Algorithms</span>
+                <span class="tag">Logic Design</span>
+                <span class="tag">Optimization</span>
+              </div>
+              <h3 class="project-title">Traffic Management System</h3>
+              <p class="project-summary">
+                Modeled and managed multi-lane traffic operations and signal timing using programming concepts and logical problem-solving to create an organized and efficient routing solution.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Algorithmic vehicle density calculation</span>
+                </div>
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Synchronized state management for intersection safety</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-outline open-project-modal" data-project-id="traffic">
+                  <span>View Details & Architecture</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Hands-on Quantum Coding with IBM -->
+          <div class="project-card glass-card" data-category="quantum" data-project-id="quantum">
+            <div class="project-banner project-quantum">
+              <div class="banner-overlay">
+                <span class="banner-badge">IBM Certification</span>
+              </div>
+              <div class="banner-icon">⚛️</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Quantum Computing</span>
+                <span class="tag">IBM Qiskit</span>
+                <span class="tag">Python</span>
+                <span class="tag">Quantum Gates</span>
+              </div>
+              <h3 class="project-title">Hands-on Quantum Coding (IBM)</h3>
+              <p class="project-summary">
+                Completed hands-on coding activities focused on introductory quantum computing concepts, practical exercises with superposition, entanglement, and quantum logic gates.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Qubit superposition & entanglement circuit simulation</span>
+                </div>
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Interactive mini-lab simulator embedded below!</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-outline open-project-modal" data-project-id="quantum">
+                  <span>View Details & Theory</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Rapid Innovation — Technical Project -->
+          <div class="project-card glass-card" data-category="quantum" data-project-id="rapid">
+            <div class="project-banner project-rapid">
+              <div class="banner-overlay">
+                <span class="banner-badge">Technical Innovation</span>
+              </div>
+              <div class="banner-icon">💡</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Innovation</span>
+                <span class="tag">HCI Design</span>
+                <span class="tag">Problem Solving</span>
+                <span class="tag">Prototyping</span>
+              </div>
+              <h3 class="project-title">Rapid Innovation — Technical Project</h3>
+              <p class="project-summary">
+                Contributed to a high-speed technical innovation project applying core programming, Human-Computer Interface (HCI) concepts, and rapid prototyping to solve user-centric challenges.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Rapid ideation to functional digital prototype</span>
+                </div>
+                <div class="highlight-item">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Human-Computer Interaction usability validation</span>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-outline open-project-modal" data-project-id="rapid">
+                  <span>View Details & Methodology</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE QUANTUM & LOGIC MINI-LAB -->
+    <section class="section quantum-lab-section" id="quantum-lab">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Interactive Showcase</span>
+          <h2 class="section-title">Quantum Logic <span class="gradient-text">Mini-Lab</span></h2>
+          <p class="section-subtitle">Inspired by my IBM Quantum Coding certification, test quantum gates on a 2-Qubit state right in your browser!</p>
+        </div>
+
+        <div class="quantum-lab-card glass-card">
+          <div class="lab-header">
+            <div class="lab-title-group">
+              <span class="lab-badge">Live Simulation</span>
+              <h3>Interactive Qubit Circuit Simulator</h3>
+            </div>
+            <button class="btn btn-sm btn-ghost" id="resetQuantumLab">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"></polyline><polyline points="23 20 23 14 17 14"></polyline><path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"></path></svg>
+              <span>Reset Qubits (|00⟩)</span>
+            </button>
+          </div>
+
+          <div class="lab-workspace">
+            <!-- Quantum Gate Selection Toolbar -->
+            <div class="gate-toolbar">
+              <span class="toolbar-label">Select Quantum Gate to Apply:</span>
+              <div class="gate-buttons">
+                <button class="gate-btn" data-gate="H" title="Hadamard Gate (Creates Superposition)">
+                  <span class="gate-letter">H</span>
+                  <span class="gate-sub">Hadamard</span>
+                </button>
+                <button class="gate-btn" data-gate="X" title="Pauli-X Gate (Bit-Flip / NOT)">
+                  <span class="gate-letter">X</span>
+                  <span class="gate-sub">Pauli-X (NOT)</span>
+                </button>
+                <button class="gate-btn" data-gate="Z" title="Pauli-Z Gate (Phase-Flip)">
+                  <span class="gate-letter">Z</span>
+                  <span class="gate-sub">Phase-Flip</span>
+                </button>
+                <button class="gate-btn" data-gate="CX" title="CNOT Gate (Entanglement)">
+                  <span class="gate-letter">CX</span>
+                  <span class="gate-sub">CNOT Entangle</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Visual Circuit Wires -->
+            <div class="circuit-wireframe">
+              <div class="wire-row" id="wire0">
+                <div class="qubit-label">
+                  <span class="q-name">q[0]</span>
+                  <span class="q-init">|0⟩</span>
+                </div>
+                <div class="wire-line">
+                  <div class="applied-gates-container" id="gatesRow0">
+                    <span class="empty-wire-placeholder">Click a gate above to apply to q[0]</span>
+                  </div>
+                </div>
+                <div class="wire-measure">
+                  <span class="measure-icon">📊</span>
+                </div>
+              </div>
+
+              <div class="wire-row" id="wire1">
+                <div class="qubit-label">
+                  <span class="q-name">q[1]</span>
+                  <span class="q-init">|0⟩</span>
+                </div>
+                <div class="wire-line">
+                  <div class="applied-gates-container" id="gatesRow1">
+                    <span class="empty-wire-placeholder">Controlled or target qubit for entanglement</span>
+                  </div>
+                </div>
+                <div class="wire-measure">
+                  <span class="measure-icon">📊</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quantum State Probability Display -->
+            <div class="quantum-results-panel">
+              <div class="results-header">
+                <h4>Quantum State Vector & Probabilities</h4>
+                <span class="state-formula" id="stateFormula">|ψ⟩ = 1.00|00⟩</span>
+              </div>
+              <div class="probability-bars">
+                <div class="prob-item">
+                  <span class="basis-state">|00⟩</span>
+                  <div class="prob-bar-track">
+                    <div class="prob-bar-fill" id="prob00" style="width: 100%;"></div>
+                  </div>
+                  <span class="prob-val" id="val00">100%</span>
+                </div>
+                <div class="prob-item">
+                  <span class="basis-state">|01⟩</span>
+                  <div class="prob-bar-track">
+                    <div class="prob-bar-fill" id="prob01" style="width: 0%;"></div>
+                  </div>
+                  <span class="prob-val" id="val01">0%</span>
+                </div>
+                <div class="prob-item">
+                  <span class="basis-state">|10⟩</span>
+                  <div class="prob-bar-track">
+                    <div class="prob-bar-fill" id="prob10" style="width: 0%;"></div>
+                  </div>
+                  <span class="prob-val" id="val10">0%</span>
+                </div>
+                <div class="prob-item">
+                  <span class="basis-state">|11⟩</span>
+                  <div class="prob-bar-track">
+                    <div class="prob-bar-fill" id="prob11" style="width: 0%;"></div>
+                  </div>
+                  <span class="prob-val" id="val11">0%</span>
+                </div>
+              </div>
+
+              <!-- Explanation Note -->
+              <div class="quantum-explainer" id="quantumExplanation">
+                <span class="explainer-icon">💡</span>
+                <span class="explainer-text"><strong>Initial State:</strong> Qubits initialized to ground state |00⟩. Applying the <strong>Hadamard (H)</strong> gate creates a 50/50 superposition state!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS TIMELINE -->
+    <section class="section timeline-section" id="timeline">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">Academic qualifications and recognized industry certifications.</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1: Degree -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge-row">
+                <span class="badge-education">Higher Education</span>
+                <span class="timeline-date">2024 – 2028</span>
+              </div>
+              <h3 class="timeline-role">B.Tech — Information Technology</h3>
+              <h4 class="timeline-org">Nandha Engineering College (Autonomous), Erode</h4>
+              <p class="timeline-desc">
+                Focusing on core computer science subjects: Data Structures, Object-Oriented Programming (Java), Web Development, Database Management Systems (DBMS), Operating Systems, and Computer Networks.
+              </p>
+              <div class="timeline-metric">
+                <span class="metric-chip">CGPA: <strong>7.2</strong></span>
+                <span class="metric-chip">Erode, Tamil Nadu</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: IBM Quantum Certification -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge-row">
+                <span class="badge-cert">Certification</span>
+                <span class="timeline-date">IBM Verified</span>
+              </div>
+              <h3 class="timeline-role">Hands-on Quantum Coding with IBM</h3>
+              <h4 class="timeline-org">IBM Quantum</h4>
+              <p class="timeline-desc">
+                Completed hands-on coding modules focused on introductory quantum computing concepts, practical gate operations, circuit building, and quantum algorithms through interactive exercises.
+              </p>
+              <div class="cert-skills-tags">
+                <span class="tag">Quantum Circuits</span>
+                <span class="tag">Superposition</span>
+                <span class="tag">Logic Gates</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: NPTEL HCI -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge-row">
+                <span class="badge-cert">NPTEL Certificate</span>
+                <span class="timeline-date">Ministry of Education, India</span>
+              </div>
+              <h3 class="timeline-role">Design & Implementation of Human-Computer Interfaces</h3>
+              <h4 class="timeline-org">NPTEL / IIT Online Certification</h4>
+              <p class="timeline-desc">
+                Studied comprehensive HCI paradigms, user mental models, usability heuristics, cognitive ergonomics, accessible interface design, and iterative evaluation frameworks.
+              </p>
+              <div class="cert-skills-tags">
+                <span class="tag">HCI Design</span>
+                <span class="tag">User Experience</span>
+                <span class="tag">Usability Testing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 4: Rapid Innovation -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge-row">
+                <span class="badge-cert">Technical Project Award</span>
+                <span class="timeline-date">Project Milestone</span>
+              </div>
+              <h3 class="timeline-role">Rapid Innovation — Technical</h3>
+              <h4 class="timeline-org">Technical Innovation Showcase</h4>
+              <p class="timeline-desc">
+                Awarded for contributing to rapid innovation technical problem-solving, converting software requirements into scalable digital workflows.
+              </p>
+              <div class="cert-skills-tags">
+                <span class="tag">Rapid Prototyping</span>
+                <span class="tag">Problem Solving</span>
+                <span class="tag">Agile Execution</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RECRUITER HUB -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-subtitle">Interested in discussing an internship, project collaboration, or interview? Reach out directly!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Contact Info -->
+          <div class="contact-info-card glass-card">
+            <div class="contact-card-header">
+              <div class="contact-avatar-pill">EV</div>
+              <div>
+                <h3 class="contact-name">Elakkiya V</h3>
+                <span class="contact-status">Available for Opportunities</span>
+              </div>
+            </div>
+
+            <p class="contact-intro">
+              I am actively looking for software engineering internships and full-stack developer roles where I can contribute, learn, and build impactful software.
+            </p>
+
+            <div class="contact-channels">
+              <!-- Email Item -->
+              <div class="channel-item">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Email Address</span>
+                  <a href="mailto:elakkiya051@gmail.com" class="channel-value">elakkiya051@gmail.com</a>
+                </div>
+                <button class="btn-icon copy-btn" data-copy="elakkiya051@gmail.com" title="Copy Email">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                </button>
+              </div>
+
+              <!-- Phone Item -->
+              <div class="channel-item">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Phone / WhatsApp</span>
+                  <a href="tel:+919361854254" class="channel-value">+91 9361854254</a>
+                </div>
+                <button class="btn-icon copy-btn" data-copy="9361854254" title="Copy Phone">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                </button>
+              </div>
+
+              <!-- Location Item -->
+              <div class="channel-item">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Location</span>
+                  <span class="channel-value">Erode, Tamil Nadu, India</span>
+                </div>
+              </div>
+
+              <!-- LeetCode Item -->
+              <div class="channel-item">
+                <div class="channel-icon leetcode-bg">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.607 2.6 2.6 0 0 1 .612-.472l3.87-4.143 5.405-5.788c.54-.54.54-1.414 0-1.954A1.374 1.374 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">Coding Profile</span>
+                  <a href="https://leetcode.com/u/elakkiyaveeranK/" target="_blank" rel="noopener noreferrer" class="channel-value">leetcode.com/u/elakkiyaveeranK/</a>
+                </div>
+                <a href="https://leetcode.com/u/elakkiyaveeranK/" target="_blank" rel="noopener noreferrer" class="btn-icon" title="Open LeetCode">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Message / Invite Form -->
+          <div class="contact-form-card glass-card">
+            <h3 class="form-title">Send a Direct Message</h3>
+            <p class="form-sub">Fill in your inquiry and it will automatically open in your default email client ready to send.</p>
+
+            <form id="contactForm" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Your Name / Organization</label>
+                  <input type="text" id="senderName" class="form-input" placeholder="e.g. Alex (Tech Recruiter)" required>
+                </div>
+                <div class="form-group">
+                  <label for="senderEmail">Your Email</label>
+                  <input type="email" id="senderEmail" class="form-input" placeholder="e.g. alex@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="messageSubject">Subject</label>
+                <select id="messageSubject" class="form-input">
+                  <option value="Internship / Job Opportunity">💼 Internship / Job Opportunity</option>
+                  <option value="Interview Invitation">📅 Interview Invitation</option>
+                  <option value="Project Collaboration">🤝 Project Collaboration</option>
+                  <option value="General Inquiry">💬 General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="messageBody">Message</label>
+                <textarea id="messageBody" class="form-input" rows="5" placeholder="Hi Elakkiya, we loved your portfolio and would like to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message to Elakkiya</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-badge">EV</span>
+          <span>Elakkiya V</span>
+        </a>
+        <p class="footer-tagline">Aspiring Full-Stack Developer • Nandha Engineering College</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#quantum-lab">Quantum Lab</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-right">
+        <p class="copyright">© 2026 Elakkiya V. Crafted for recruitment & portfolio showcase.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RESUME PREVIEW & DOWNLOAD MODAL -->
+  <div class="modal-backdrop" id="resumeModal" aria-hidden="true" role="dialog">
+    <div class="modal-content glass-card resume-modal-container">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <h3>Elakkiya V — Professional Resume</h3>
+        </div>
+        <div class="modal-controls">
+          <a href="resume-Elakkiya.pdf" download="Elakkiya_V_Resume.pdf" class="btn btn-sm btn-primary" title="Download Official PDF">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Download PDF</span>
+          </a>
+          <button class="btn btn-sm btn-ghost" id="printResumeBtn" title="Print Resume">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>Print</span>
+          </button>
+          <button class="btn-icon close-modal-btn" data-close-modal="resumeModal" aria-label="Close modal">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-scrollable-body">
+        <!-- Digital Clean Resume Template -->
+        <div class="printable-resume" id="printableResume">
+          <div class="resume-sheet">
+            <header class="resume-sheet-header">
+              <h1 class="r-name">ELAKKIYA V</h1>
+              <p class="r-title">Aspiring Full-Stack Developer | B.Tech Information Technology Student</p>
+              <div class="r-contact-line">
+                <span>Erode, Tamil Nadu</span> • 
+                <span>9361854254</span> • 
+                <span>elakkiya051@gmail.com</span> • 
+                <a href="https://leetcode.com/u/elakkiyaveeranK/" target="_blank">leetcode.com/u/elakkiyaveeranK/</a>
+              </div>
+            </header>
+
+            <section class="r-section">
+              <h2 class="r-section-title">PROFESSIONAL SUMMARY</h2>
+              <p class="r-text">
+                Aspiring Full-Stack Developer and B.Tech Information Technology student with a strong foundation in JavaScript, Java, HTML, CSS, and basic Python. Highly motivated to strengthen web development skills, learn modern technologies and frameworks, and build practical, scalable digital solutions.
+              </p>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">TECHNICAL SKILLS</h2>
+              <div class="r-skills-grid">
+                <div class="r-skill-row"><strong class="r-skill-cat">Programming:</strong> Java, JavaScript, Basic Python</div>
+                <div class="r-skill-row"><strong class="r-skill-cat">Web Technologies:</strong> HTML, CSS</div>
+                <div class="r-skill-row"><strong class="r-skill-cat">Database:</strong> SQL</div>
+                <div class="r-skill-row"><strong class="r-skill-cat">Tools:</strong> VS Code, Git, LeetCode</div>
+              </div>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">PROJECTS</h2>
+              <div class="r-project-item">
+                <h3 class="r-project-name">Hospital Management System</h3>
+                <ul class="r-bullet-list">
+                  <li>Developed an academic application to organize and manage hospital-related information.</li>
+                  <li>Applied programming and database concepts to improve data organization and accessibility.</li>
+                </ul>
+              </div>
+              <div class="r-project-item">
+                <h3 class="r-project-name">Traffic Management System</h3>
+                <ul class="r-bullet-list">
+                  <li>Developed a project to model and manage traffic-related operations using programming concepts.</li>
+                  <li>Applied logical problem-solving to create an organized and efficient solution.</li>
+                </ul>
+              </div>
+              <div class="r-project-item">
+                <h3 class="r-project-name">Hands-on Quantum Coding with IBM</h3>
+                <ul class="r-bullet-list">
+                  <li>Completed hands-on coding activities focused on introductory quantum computing concepts.</li>
+                  <li>Applied basic quantum programming concepts through practical exercises.</li>
+                </ul>
+              </div>
+              <div class="r-project-item">
+                <h3 class="r-project-name">Rapid Innovation — Technical Project</h3>
+                <ul class="r-bullet-list">
+                  <li>Contributed to a technical innovation project by applying programming and problem-solving skills.</li>
+                  <li>Worked on developing a practical solution based on project requirements.</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">CERTIFICATIONS</h2>
+              <ul class="r-bullet-list">
+                <li>Hands-on Quantum Coding with IBM</li>
+                <li>Rapid Innovation — Technical</li>
+              </ul>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">NPTEL CERTIFICATE</h2>
+              <p class="r-text">Design & Implementation of Human-Computer Interfaces</p>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">EDUCATION</h2>
+              <div class="r-edu-block">
+                <div class="r-edu-top">
+                  <strong>Nandha Engineering College (Autonomous), Erode</strong>
+                  <span class="r-edu-years">2024 – 2028</span>
+                </div>
+                <div class="r-edu-sub">
+                  <span>B.Tech — Information Technology</span> | <span>CGPA: 7.2</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">SOFT SKILLS</h2>
+              <p class="r-text">Problem Solving • Teamwork • Quick Learning • Time Management • Communication</p>
+            </section>
+
+            <section class="r-section">
+              <h2 class="r-section-title">LANGUAGES</h2>
+              <p class="r-text">Tamil • English</p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT DEEP-DIVE MODAL -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog">
+    <div class="modal-content glass-card project-modal-container">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-project-badge" id="modalProjectCategory">Software</span>
+          <h3 id="modalProjectTitle">Project Title</h3>
+        </div>
+        <button class="btn-icon close-modal-btn" data-close-modal="projectModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-scrollable-body" id="modalProjectBody">
+        <!-- Dynamic content filled via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
